@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T21:12:33+09:00",
+  "updated_at": "2026-12-22T21:40:35+09:00",
   "items": [
     {
       "article_id": "20261216_7138_0719",
@@ -256,6 +256,13 @@
       "url": "https://www.sanguosha.com/news/20251206_7661_5719",
       "publish_time": "2025-12-06 19:59:18",
       "reason": "夺冠结果公示，无游戏内资源/改版数据"
+    },
+    {
+      "article_id": "20251201_4698_3613",
+      "title": "SGL第二赛段揭幕战：八强聚首，烽火再燃！",
+      "url": "https://www.sanguosha.com/news/20251201_4698_3613",
+      "publish_time": "2025-12-01 14:01:05",
+      "reason": "纯赛事宣发资讯，无游戏内资源或改版数据"
     }
   ]
 }

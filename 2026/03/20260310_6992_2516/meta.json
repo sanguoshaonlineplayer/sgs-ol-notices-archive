@@ -8,8 +8,8 @@
   "event_end_date": "2026-03-21",
   "server_confidence": "confirmed_ol",
   "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
-  "archived_at": "2026-12-22T19:06:14+09:00",
-  "main_image_count": 19,
+  "archived_at": "2026-12-22T21:37:45+09:00",
+  "main_image_count": 20,
   "linked_page_count": 1,
   "linked_image_total": 1,
   "linked_pages": [
@@ -26,7 +26,5 @@
       "notes": []
     }
   ],
-  "notes": [
-    "Image download failed: https://wwwoss.sanguosha.com/uploads/202511/INIntbnLBFjwq9dy.png?x-oss-process=image/quality,q_80 -> <urlopen error _ssl.c:1112: The handshake operation timed out>"
-  ]
+  "notes": []
 }

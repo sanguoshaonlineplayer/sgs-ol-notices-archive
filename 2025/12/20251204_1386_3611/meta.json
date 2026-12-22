@@ -1,0 +1,30 @@
+{
+  "article_id": "20251204_1386_3611",
+  "title": "12.6周年盛典 超多福利&限时玩法来袭！",
+  "url": "https://www.sanguosha.com/news/20251204_1386_3611",
+  "publish_time": "2025-12-05 17:01:52",
+  "event_category": "periodic_side",
+  "event_start_date": "2025-12-06",
+  "event_end_date": null,
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T21:39:57+09:00",
+  "main_image_count": 1,
+  "linked_page_count": 1,
+  "linked_image_total": 4,
+  "linked_pages": [
+    {
+      "id": "20240925_2184_3415",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "神武再世活动场 经典返场",
+      "url": "https://www.sanguosha.com/news/20240925_2184_3415",
+      "publish_time": "2024-09-26 10:04:28",
+      "local_dir": "linked/20240925_2184_3415",
+      "local_offline": "linked/20240925_2184_3415/offline.html",
+      "image_count": 4,
+      "notes": []
+    }
+  ],
+  "notes": []
+}
