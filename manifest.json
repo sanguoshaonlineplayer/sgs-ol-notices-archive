@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T22:03:03+09:00",
+  "updated_at": "2026-12-22T22:10:28+09:00",
   "source_list_url": "https://www.sanguosha.com/news/activity",
-  "total_archived_events": 173,
+  "total_archived_events": 180,
   "events": [
     {
       "article_id": "20261215_4766_2314",
@@ -2585,6 +2585,111 @@
       "linked_page_count": 0,
       "linked_image_total": 0,
       "archived_at": "2026-12-22T22:03:03+09:00"
+    },
+    {
+      "article_id": "20250827_8255_1916",
+      "title": "2025年9月排位赛将池调整公告",
+      "url": "https://www.sanguosha.com/news/20250827_8255_1916",
+      "publish_time": "2025-08-31 14:11:40",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-09-01",
+      "event_end_date": "2025-09-30",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/08/20250827_8255_1916",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:03:53+09:00"
+    },
+    {
+      "article_id": "20250827_1711_2116",
+      "title": "9.1-9.30彭羕皮肤上新 进阶军典得3倍元宝返利！",
+      "url": "https://www.sanguosha.com/news/20250827_1711_2116",
+      "publish_time": "2025-08-31 14:11:35",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-09-01",
+      "event_end_date": "2025-09-30",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/08/20250827_1711_2116",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:03:55+09:00"
+    },
+    {
+      "article_id": "20250828_6007_5215",
+      "title": "9.1-9.7国战玩法限时界将开启",
+      "url": "https://www.sanguosha.com/news/20250828_6007_5215",
+      "publish_time": "2025-08-31 14:11:30",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-09-01",
+      "event_end_date": "2025-09-07",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/08/20250828_6007_5215",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:03:57+09:00"
+    },
+    {
+      "article_id": "20250826_4219_3410",
+      "title": "8.29-9.6 七夕祈愿谋小乔来袭 七夕许愿孔淑上新 幻惑欲影*魔貂蝉琳琅绘卷上新",
+      "url": "https://www.sanguosha.com/news/20250826_4219_3410",
+      "publish_time": "2025-08-28 17:05:17",
+      "event_category": "weekly_main",
+      "event_start_date": "2025-08-29",
+      "event_end_date": "2025-09-06",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/08/20250826_4219_3410",
+      "main_image_count": 20,
+      "linked_page_count": 1,
+      "linked_image_total": 21,
+      "archived_at": "2026-12-22T22:06:42+09:00"
+    },
+    {
+      "article_id": "20250819_1283_4315",
+      "title": "8.23-8.28 奇珍翻翻乐周群、文鸯返场 夺宝绘毫靛蓝*李婉上新",
+      "url": "https://www.sanguosha.com/news/20250819_1283_4315",
+      "publish_time": "2025-08-22 17:01:58",
+      "event_category": "weekly_main",
+      "event_start_date": "2025-08-23",
+      "event_end_date": "2025-08-28",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/08/20250819_1283_4315",
+      "main_image_count": 15,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:08:41+09:00"
+    },
+    {
+      "article_id": "20250820_3390_3715",
+      "title": "8.23-8.29全民斗地主S5开赛 赢华为Mate70手机大奖！",
+      "url": "https://www.sanguosha.com/news/20250820_3390_3715",
+      "publish_time": "2025-08-22 10:01:51",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-08-23",
+      "event_end_date": "2025-08-29",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/08/20250820_3390_3715",
+      "main_image_count": 1,
+      "linked_page_count": 1,
+      "linked_image_total": 8,
+      "archived_at": "2026-12-22T22:09:23+09:00"
+    },
+    {
+      "article_id": "20250819_8283_5215",
+      "title": "国战、斗地主、活动场等限时玩法上线！",
+      "url": "https://www.sanguosha.com/news/20250819_8283_5215",
+      "publish_time": "2025-08-19 17:40:16",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-08-19",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/08/20250819_8283_5215",
+      "main_image_count": 1,
+      "linked_page_count": 1,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:10:28+09:00"
     }
   ],
   "timeline_check": {
@@ -2610,13 +2715,13 @@
     ]
   },
   "last_breakpoint": {
-    "oldest_archived_article_id": "20250903_4294_3013",
-    "oldest_event_start_date": "2025-09-07",
-    "next_candidate": "page=26"
+    "oldest_archived_article_id": "20250819_1283_4315",
+    "oldest_event_start_date": "2025-08-23",
+    "next_candidate": "page=27"
   },
   "category_counts": {
-    "weekly_main": 68,
+    "weekly_main": 70,
     "system_update": 34,
-    "periodic_side": 71
+    "periodic_side": 76
   }
 }
