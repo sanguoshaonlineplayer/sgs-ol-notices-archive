@@ -9357,7 +9357,7 @@
       "title": "8.4-8.7 鹊夜同心 爱在三国杀 七夕福利",
       "url": "https://www.sanguosha.com/news/20220803_5624_4609",
       "publish_time": "2022-08-03 17:44:50",
-      "event_category": "weekly_main",
+      "event_category": "periodic_side",
       "event_start_date": "2022-08-04",
       "event_end_date": "2022-08-07",
       "server_confidence": "confirmed_ol",
@@ -9510,7 +9510,7 @@
       "event_category": "system_update",
       "event_start_date": "2022-07-13",
       "event_end_date": null,
-      "server_confidence": "uncertain",
+      "server_confidence": "confirmed_ol",
       "local_dir": "2022/07/20220712_2766_0914",
       "main_image_count": 0,
       "linked_page_count": 0,
@@ -9535,14 +9535,7 @@
   ],
   "timeline_check": {
     "gaps": [],
-    "event_overlaps": [
-      {
-        "first": "20220726_9170_1114",
-        "second": "20220803_5624_4609",
-        "first_range": "2022-07-30 ~ 2022-08-07",
-        "second_range": "2022-08-04 ~ 2022-08-07"
-      }
-    ],
+    "event_overlaps": [],
     "overlapping_page1_announcements": [
       {
         "article_id": "20261104_9682_0011",
@@ -9568,8 +9561,8 @@
     "next_candidate": "page=86"
   },
   "category_counts": {
-    "weekly_main": 233,
+    "weekly_main": 232,
     "system_update": 183,
-    "periodic_side": 220
+    "periodic_side": 221
   }
 }
