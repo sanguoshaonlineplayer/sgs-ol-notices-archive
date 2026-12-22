@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T21:59:28+09:00",
+  "updated_at": "2026-12-22T22:01:26+09:00",
   "source_list_url": "https://www.sanguosha.com/news/activity",
-  "total_archived_events": 158,
+  "total_archived_events": 166,
   "events": [
     {
       "article_id": "20261215_4766_2314",
@@ -2360,6 +2360,126 @@
       "linked_page_count": 1,
       "linked_image_total": 8,
       "archived_at": "2026-12-22T21:59:28+09:00"
+    },
+    {
+      "article_id": "20250929_9265_5519",
+      "title": "2025年10月排位赛将池调整公告",
+      "url": "https://www.sanguosha.com/news/20250929_9265_5519",
+      "publish_time": "2025-09-30 17:07:32",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-10-01",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/09/20250929_9265_5519",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:00:26+09:00"
+    },
+    {
+      "article_id": "20250929_8732_5819",
+      "title": "10.1-10.31鲁肃皮肤上新 进阶军典得3倍元宝返利！",
+      "url": "https://www.sanguosha.com/news/20250929_8732_5819",
+      "publish_time": "2025-09-30 17:07:30",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-10-01",
+      "event_end_date": "2025-10-31",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/09/20250929_8732_5819",
+      "main_image_count": 1,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:00:31+09:00"
+    },
+    {
+      "article_id": "20250922_1155_0216",
+      "title": "9.26-9.30 金秋祈愿谋孙坚返场 占星秘宝 策马驱前*界程普夺宝上新",
+      "url": "https://www.sanguosha.com/news/20250922_1155_0216",
+      "publish_time": "2025-09-25 17:00:11",
+      "event_category": "weekly_main",
+      "event_start_date": "2025-09-26",
+      "event_end_date": "2025-09-30",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/09/20250922_1155_0216",
+      "main_image_count": 11,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:00:38+09:00"
+    },
+    {
+      "article_id": "20250925_6388_2914",
+      "title": "9.26日斗地主等限时玩法抢先来袭 更多福利&玩法10.1日等你来",
+      "url": "https://www.sanguosha.com/news/20250925_6388_2914",
+      "publish_time": "2025-09-25 16:55:35",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-09-26",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/09/20250925_6388_2914",
+      "main_image_count": 1,
+      "linked_page_count": 1,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:00:45+09:00"
+    },
+    {
+      "article_id": "20250922_3043_2711",
+      "title": "斗地主技能共苦调整公告",
+      "url": "https://www.sanguosha.com/news/20250922_3043_2711",
+      "publish_time": "2025-09-22 15:36:20",
+      "event_category": "system_update",
+      "event_start_date": "2025-09-22",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/09/20250922_3043_2711",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:00:46+09:00"
+    },
+    {
+      "article_id": "20250917_5931_1913",
+      "title": "9.20-9.25 秋分祈福谋邓艾来袭 传说皮肤锦衣青云*邹氏上新",
+      "url": "https://www.sanguosha.com/news/20250917_5931_1913",
+      "publish_time": "2025-09-19 17:00:23",
+      "event_category": "weekly_main",
+      "event_start_date": "2025-09-20",
+      "event_end_date": "2025-09-25",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/09/20250917_5931_1913",
+      "main_image_count": 8,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:00:53+09:00"
+    },
+    {
+      "article_id": "20250916_8081_4413",
+      "title": "【重要】9月17日《三国杀OL》3.8.3版本更新停服维护公告",
+      "url": "https://www.sanguosha.com/news/20250916_8081_4413",
+      "publish_time": "2025-09-16 18:03:51",
+      "event_category": "system_update",
+      "event_start_date": "2025-09-17",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/09/20250916_8081_4413",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T22:00:54+09:00"
+    },
+    {
+      "article_id": "20250909_8014_1816",
+      "title": "9.13-9.19 早秋许愿谋许攸上新 祈愿台闪刘宏来袭",
+      "url": "https://www.sanguosha.com/news/20250909_8014_1816",
+      "publish_time": "2025-09-12 17:00:02",
+      "event_category": "weekly_main",
+      "event_start_date": "2025-09-13",
+      "event_end_date": "2025-09-19",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/09/20250909_8014_1816",
+      "main_image_count": 26,
+      "linked_page_count": 1,
+      "linked_image_total": 3,
+      "archived_at": "2026-12-22T22:01:26+09:00"
     }
   ],
   "timeline_check": {
@@ -2385,13 +2505,13 @@
     ]
   },
   "last_breakpoint": {
-    "oldest_archived_article_id": "20250926_4722_1214",
-    "oldest_event_start_date": "2025-10-01",
-    "next_candidate": "page=24"
+    "oldest_archived_article_id": "20250909_8014_1816",
+    "oldest_event_start_date": "2025-09-13",
+    "next_candidate": "page=25"
   },
   "category_counts": {
-    "weekly_main": 64,
-    "system_update": 29,
-    "periodic_side": 65
+    "weekly_main": 67,
+    "system_update": 31,
+    "periodic_side": 68
   }
 }

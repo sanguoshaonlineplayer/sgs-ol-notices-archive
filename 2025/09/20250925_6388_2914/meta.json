@@ -1,0 +1,30 @@
+{
+  "article_id": "20250925_6388_2914",
+  "title": "9.26日斗地主等限时玩法抢先来袭 更多福利&玩法10.1日等你来",
+  "url": "https://www.sanguosha.com/news/20250925_6388_2914",
+  "publish_time": "2025-09-25 16:55:35",
+  "event_category": "periodic_side",
+  "event_start_date": "2025-09-26",
+  "event_end_date": null,
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T22:00:45+09:00",
+  "main_image_count": 1,
+  "linked_page_count": 1,
+  "linked_image_total": 0,
+  "linked_pages": [
+    {
+      "id": "20240428_4808_2216",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "4.29-5.13剑阁决战 经典PVE玩法返场 随机事件上新！",
+      "url": "https://www.sanguosha.com/news/20240428_4808_2216",
+      "publish_time": "2024-04-28 18:53:44",
+      "local_dir": "linked/20240428_4808_2216",
+      "local_offline": "linked/20240428_4808_2216/offline.html",
+      "image_count": 0,
+      "notes": []
+    }
+  ],
+  "notes": []
+}
