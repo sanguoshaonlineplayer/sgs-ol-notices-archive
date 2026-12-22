@@ -1,0 +1,44 @@
+[
+  {
+    "original_url": "https://wwwoss.sanguosha.com/uploads/202605/82e4BtN6wwICjBwK.jpeg?x-oss-process=image/quality,q_80",
+    "local_path": "assets/img_01.jpeg",
+    "alt": "",
+    "size_bytes": 66828
+  },
+  {
+    "original_url": "https://wwwoss.sanguosha.com/uploads/202509/g7rkkDStI4ng4SED.png?x-oss-process=image/quality,q_80",
+    "local_path": "assets/img_02.png",
+    "alt": "",
+    "size_bytes": 13975
+  },
+  {
+    "original_url": "https://wwwoss.sanguosha.com/uploads/202509/USt6upXvzy305slr.png?x-oss-process=image/quality,q_80",
+    "local_path": "assets/img_03.png",
+    "alt": "",
+    "size_bytes": 9370
+  },
+  {
+    "original_url": "https://wwwoss.sanguosha.com/uploads/202509/yrjcz68L850KireQ.png?x-oss-process=image/quality,q_80",
+    "local_path": "assets/img_04.png",
+    "alt": "",
+    "size_bytes": 9370
+  },
+  {
+    "original_url": "https://wwwoss.sanguosha.com/uploads/202402/RbVtedaXgrG2e5br.png?x-oss-process=image/quality,q_60",
+    "local_path": "assets/img_05.png",
+    "alt": "",
+    "size_bytes": 8342
+  },
+  {
+    "original_url": "https://wwwoss.sanguosha.com/uploads/202511/Amq5hNf5jOjzIwPd.png?x-oss-process=image/quality,q_80",
+    "local_path": "assets/img_06.png",
+    "alt": "",
+    "size_bytes": 9370
+  },
+  {
+    "original_url": "https://wwwoss.sanguosha.com/uploads/202605/HweZegetQj5bEpqa.png?x-oss-process=image/quality,q_80",
+    "local_path": "assets/img_07.png",
+    "alt": "",
+    "size_bytes": 958617
+  }
+]

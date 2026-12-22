@@ -1,0 +1,42 @@
+{
+  "article_id": "20260612_7102_0710",
+  "title": "6.18-6.26 端午钜惠界郭皇后、界张松来袭 擎天柱石 金城银焰*董翓琳琅绘卷上新",
+  "url": "https://www.sanguosha.com/news/20260612_7102_0710",
+  "publish_time": "2026-06-17 17:14:20",
+  "event_category": "weekly_main",
+  "event_start_date": "2026-06-18",
+  "event_end_date": "2026-06-26",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T18:45:04+09:00",
+  "main_image_count": 18,
+  "linked_page_count": 2,
+  "linked_image_total": 25,
+  "linked_pages": [
+    {
+      "id": "20260615_9096_2719",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "6.18-6.26 端午活动新品皮肤一览",
+      "url": "https://www.sanguosha.com/news/20260615_9096_2719",
+      "publish_time": "2026-06-17 17:14:30",
+      "local_dir": "linked/20260615_9096_2719",
+      "local_offline": "linked/20260615_9096_2719/offline.html",
+      "image_count": 24,
+      "notes": []
+    },
+    {
+      "id": "20260615_7728_2719",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "6.18-6.26 端午活动概率公示",
+      "url": "https://www.sanguosha.com/news/20260615_7728_2719",
+      "publish_time": "2026-06-17 17:14:27",
+      "local_dir": "linked/20260615_7728_2719",
+      "local_offline": "linked/20260615_7728_2719/offline.html",
+      "image_count": 1,
+      "notes": []
+    }
+  ],
+  "notes": []
+}
