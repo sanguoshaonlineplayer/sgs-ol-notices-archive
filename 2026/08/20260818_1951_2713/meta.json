@@ -1,0 +1,42 @@
+{
+  "article_id": "20260818_1951_2713",
+  "title": "8.22-8.30 开学祈福曹金玉&刘璋来袭 限时双倍重置 寻宝阁界步练师上新",
+  "url": "https://www.sanguosha.com/news/20260818_1951_2713",
+  "publish_time": "2026-08-21 17:00:13",
+  "event_category": "weekly_main",
+  "event_start_date": "2026-08-22",
+  "event_end_date": "2026-08-30",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T18:21:29+09:00",
+  "main_image_count": 21,
+  "linked_page_count": 2,
+  "linked_image_total": 22,
+  "linked_pages": [
+    {
+      "id": "20260821_4861_2413",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "8.22-8.30 开学季活动新品皮肤一览",
+      "url": "https://www.sanguosha.com/news/20260821_4861_2413",
+      "publish_time": "2026-08-21 17:00:08",
+      "local_dir": "linked/20260821_4861_2413",
+      "local_offline": "linked/20260821_4861_2413/offline.html",
+      "image_count": 20,
+      "notes": []
+    },
+    {
+      "id": "20260821_7705_2313",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "8.22-8.30 开学季活动概率公示",
+      "url": "https://www.sanguosha.com/news/20260821_7705_2313",
+      "publish_time": "2026-08-21 17:00:11",
+      "local_dir": "linked/20260821_7705_2313",
+      "local_offline": "linked/20260821_7705_2313/offline.html",
+      "image_count": 2,
+      "notes": []
+    }
+  ],
+  "notes": []
+}

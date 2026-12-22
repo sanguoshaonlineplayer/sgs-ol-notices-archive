@@ -1,0 +1,41 @@
+{
+  "article_id": "20261103_5025_0810",
+  "title": "11.7-11.14 特惠祈福界钟会、王皑来袭 秉钧持衡*魔孙权琳琅绘卷上新",
+  "url": "https://www.sanguosha.com/news/20261103_5025_0810",
+  "publish_time": "2026-11-06 17:02:20",
+  "event_start_date": "2026-11-07",
+  "event_end_date": "2026-11-14",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "三国杀OL官网活动列表，标题含OL常规特惠祈福与琳琅绘卷（魔孙权）；页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T17:13:28+09:00",
+  "main_image_count": 24,
+  "linked_page_count": 2,
+  "linked_image_total": 27,
+  "linked_pages": [
+    {
+      "id": "20261103_7967_0714",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "11.7-11.14 特惠活动新品皮肤一览",
+      "url": "https://www.sanguosha.com/news/20261103_7967_0714",
+      "publish_time": "2026-11-06 17:01:45",
+      "local_dir": "linked/20261103_7967_0714",
+      "local_offline": "linked/20261103_7967_0714/offline.html",
+      "image_count": 25,
+      "notes": []
+    },
+    {
+      "id": "20261103_4636_0714",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "11.7-11.14 特惠活动概率公示",
+      "url": "https://www.sanguosha.com/news/20261103_4636_0714",
+      "publish_time": "2026-11-06 17:01:48",
+      "local_dir": "linked/20261103_4636_0714",
+      "local_offline": "linked/20261103_4636_0714/offline.html",
+      "image_count": 2,
+      "notes": []
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,115 @@
+{
+  "article_id": "20261201_2994_3415",
+  "title": "12.5-12.13 周年祈福魔张角&孙寒华来袭 限时双倍重置 奇珍翻翻乐许劭上新",
+  "url": "https://www.sanguosha.com/news/20261201_2994_3415",
+  "publish_time": "2026-12-04 16:12:19",
+  "event_start_date": "2026-12-05",
+  "event_end_date": "2026-12-13",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'；页头 Logo 为「三国杀OL」（浏览器实测），正文未出现十周年/新服/移动版/手杀等异服字样",
+  "archived_at": "2026-12-22T16:43:05+09:00",
+  "main_image_count": 5,
+  "linked_page_count": 8,
+  "linked_image_total": 34,
+  "linked_pages": [
+    {
+      "id": "20261204_6891_1911",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "12.5-12.13 周年活动新品皮肤一览",
+      "url": "https://www.sanguosha.com/news/20261204_6891_1911",
+      "publish_time": "2026-12-04 16:10:04",
+      "local_dir": "linked/20261204_6891_1911",
+      "local_offline": "linked/20261204_6891_1911/offline.html",
+      "image_count": 32,
+      "notes": []
+    },
+    {
+      "id": "20261202_9615_5513",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "12.5-12.13 周年祈福概率公示",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261202_9615_5513.html",
+      "publish_time": "2026-12-02 13:51:34",
+      "local_dir": "linked/20261202_9615_5513",
+      "local_offline": "linked/20261202_9615_5513/offline.html",
+      "image_count": 0,
+      "notes": []
+    },
+    {
+      "id": "20261203_7009_0611",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "12.5-12.13 周年奇珍活动概率公示",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261203_7009_0611.html",
+      "publish_time": "2026-12-03 10:23:45",
+      "local_dir": "linked/20261203_7009_0611",
+      "local_offline": "linked/20261203_7009_0611/offline.html",
+      "image_count": 0,
+      "notes": []
+    },
+    {
+      "id": "20261203_5380_0518",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "12.5-12.31 周年寻宝阁活动概率公示",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261203_5380_0518.html",
+      "publish_time": "2026-12-03 18:05:16",
+      "local_dir": "linked/20261203_5380_0518",
+      "local_offline": "linked/20261203_5380_0518/offline.html",
+      "image_count": 0,
+      "notes": []
+    },
+    {
+      "id": "20261118_9632_1616",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "琳琅绘卷-皮肤概率公示4",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261118_9632_1616.html",
+      "publish_time": "2026-11-18 16:09:10",
+      "local_dir": "linked/20261118_9632_1616",
+      "local_offline": "linked/20261118_9632_1616/offline.html",
+      "image_count": 1,
+      "notes": []
+    },
+    {
+      "id": "20261116_2087_5709",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "琳琅绘卷-皮肤概率公示5",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261116_2087_5709.html",
+      "publish_time": "2026-11-16 09:50:43",
+      "local_dir": "linked/20261116_2087_5709",
+      "local_offline": "linked/20261116_2087_5709/offline.html",
+      "image_count": 1,
+      "notes": []
+    },
+    {
+      "id": "20261202_5743_4313",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "12.5-12.18 周年祈愿台概率",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261202_5743_4313.html",
+      "publish_time": "2026-12-02 13:41:13",
+      "local_dir": "linked/20261202_5743_4313",
+      "local_offline": "linked/20261202_5743_4313/offline.html",
+      "image_count": 0,
+      "notes": []
+    },
+    {
+      "id": "20261202_9559_2917",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "12.5-12.13 周年夺宝及红包等概率",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261202_9559_2917.html",
+      "publish_time": "2026-12-02 17:29:10",
+      "local_dir": "linked/20261202_9559_2917",
+      "local_offline": "linked/20261202_9559_2917/offline.html",
+      "image_count": 0,
+      "notes": []
+    }
+  ],
+  "notes": [
+    "Image download blocked by CDN (HTTP 307 Tengine custom_acl redirect loop / SSL handshake timeout): https://wwwoss.sanguosha.com/uploads/202612/SPUSXh5sqA8Xccsp.png?x-oss-process=image/quality,q_80"
+  ]
+}

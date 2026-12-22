@@ -1,0 +1,89 @@
+{
+  "article_id": "20261209_8144_1914",
+  "title": "12.14-12.18 谋文丑冬月祈愿回归 蒲元、关索祈福返场",
+  "url": "https://www.sanguosha.com/news/20261209_8144_1914",
+  "publish_time": "2026-12-11 17:28:42",
+  "event_start_date": "2026-12-14",
+  "event_end_date": "2026-12-18",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'；页头 Logo 为「三国杀OL」（浏览器实测），正文未出现十周年/新服/移动版/手杀等异服字样",
+  "archived_at": "2026-12-22T16:36:56+09:00",
+  "main_image_count": 1,
+  "linked_page_count": 6,
+  "linked_image_total": 0,
+  "linked_pages": [
+    {
+      "id": "20261209_8321_4014",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "12.14-12.25 祈福概率公示",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261209_8321_4014.html",
+      "publish_time": "2026-12-09 14:40:33",
+      "local_dir": "linked/20261209_8321_4014",
+      "local_offline": "linked/20261209_8321_4014/offline.html",
+      "image_count": 0,
+      "notes": []
+    },
+    {
+      "id": "20261208_2363_3814",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "冬月祈愿台(谋文丑)概率公示-27.12.13",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261208_2363_3814.html",
+      "publish_time": "2026-12-08 14:37:11",
+      "local_dir": "linked/20261208_2363_3814",
+      "local_offline": "linked/20261208_2363_3814/offline.html",
+      "image_count": 0,
+      "notes": []
+    },
+    {
+      "id": "20261208_1009_0714",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "初夏祈愿台(崔琰)概率公示-27.5.22",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261208_1009_0714.html",
+      "publish_time": "2026-12-08 14:07:39",
+      "local_dir": "linked/20261208_1009_0714",
+      "local_offline": "linked/20261208_1009_0714/offline.html",
+      "image_count": 0,
+      "notes": []
+    },
+    {
+      "id": "20261208_4722_5613",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "闪耀祈愿台(闪赵云)概率公示-27.2.28",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261208_4722_5613.html",
+      "publish_time": "2026-12-08 13:56:05",
+      "local_dir": "linked/20261208_4722_5613",
+      "local_offline": "linked/20261208_4722_5613/offline.html",
+      "image_count": 0,
+      "notes": []
+    },
+    {
+      "id": "20261208_5344_5413",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "新春祈愿台(SP刘备)概率公示-27.2.13",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261208_5344_5413.html",
+      "publish_time": "2026-12-08 13:53:38",
+      "local_dir": "linked/20261208_5344_5413",
+      "local_offline": "linked/20261208_5344_5413/offline.html",
+      "image_count": 0,
+      "notes": []
+    },
+    {
+      "id": "20261209_5754_1615",
+      "kind": "publicity",
+      "relation": "linked_in_body",
+      "title": "12.14-12.18 夺宝行动及红包等概率",
+      "url": "https://www.sanguosha.com/publicity/detail2/20261209_5754_1615.html",
+      "publish_time": "2026-12-09 15:15:50",
+      "local_dir": "linked/20261209_5754_1615",
+      "local_offline": "linked/20261209_5754_1615/offline.html",
+      "image_count": 0,
+      "notes": []
+    }
+  ],
+  "notes": []
+}

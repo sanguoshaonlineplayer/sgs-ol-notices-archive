@@ -1,0 +1,29 @@
+{
+  "article_id": "20261111_6566_5413",
+  "title": "11.15-11.20 初冬祈愿闪刘宏回归 曹宪曹华、张琪瑛祈福返场",
+  "url": "https://www.sanguosha.com/news/20261111_6566_5413",
+  "publish_time": "2026-11-13 17:00:21",
+  "event_start_date": "2026-11-15",
+  "event_end_date": "2026-11-20",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "三国杀OL官网活动列表，标题属OL常规祈愿/祈福返场周期（闪刘宏、曹宪曹华、张琪瑛）；页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T17:10:29+09:00",
+  "main_image_count": 4,
+  "linked_page_count": 1,
+  "linked_image_total": 1,
+  "linked_pages": [
+    {
+      "id": "20261112_3091_2013",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "11.15-11.20活动概率公示",
+      "url": "https://www.sanguosha.com/news/20261112_3091_2013",
+      "publish_time": "2026-11-13 17:00:11",
+      "local_dir": "linked/20261112_3091_2013",
+      "local_offline": "linked/20261112_3091_2013/offline.html",
+      "image_count": 1,
+      "notes": []
+    }
+  ],
+  "notes": []
+}
