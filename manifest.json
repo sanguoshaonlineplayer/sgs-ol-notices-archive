@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T18:30:58+09:00",
+  "updated_at": "2026-12-22T18:37:14+09:00",
   "source_list_url": "https://www.sanguosha.com/news/activity",
-  "total_archived_events": 52,
+  "total_archived_events": 61,
   "events": [
     {
       "article_id": "20261215_4766_2314",
@@ -770,6 +770,141 @@
       "linked_page_count": 0,
       "linked_image_total": 0,
       "archived_at": "2026-12-22T18:30:58+09:00"
+    },
+    {
+      "article_id": "20260709_5388_3211",
+      "title": "7.11夏日盛典福利活动&限时玩法来袭！",
+      "url": "https://www.sanguosha.com/news/20260709_5388_3211",
+      "publish_time": "2026-07-10 17:12:21",
+      "event_category": "periodic_side",
+      "event_start_date": "2026-07-11",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/07/20260709_5388_3211",
+      "main_image_count": 3,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:35:21+09:00"
+    },
+    {
+      "article_id": "20260708_3742_3119",
+      "title": "7.11-7.17全民斗地主S13开赛 赢华为Mate80手机大奖！",
+      "url": "https://www.sanguosha.com/news/20260708_3742_3119",
+      "publish_time": "2026-07-10 17:12:18",
+      "event_category": "periodic_side",
+      "event_start_date": "2026-07-11",
+      "event_end_date": "2026-07-17",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/07/20260708_3742_3119",
+      "main_image_count": 1,
+      "linked_page_count": 1,
+      "linked_image_total": 8,
+      "archived_at": "2026-12-22T18:35:29+09:00"
+    },
+    {
+      "article_id": "20260707_6715_4813",
+      "title": "7.11-7.19 夏日盛典裴秀、谋贾诩来袭 首充双倍重置 琳琅绘卷朔虎衔锋*曹纯上新",
+      "url": "https://www.sanguosha.com/news/20260707_6715_4813",
+      "publish_time": "2026-07-10 17:04:56",
+      "event_category": "weekly_main",
+      "event_start_date": "2026-07-11",
+      "event_end_date": "2026-07-19",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/07/20260707_6715_4813",
+      "main_image_count": 20,
+      "linked_page_count": 2,
+      "linked_image_total": 31,
+      "archived_at": "2026-12-22T18:36:55+09:00"
+    },
+    {
+      "article_id": "20260701_8519_0210",
+      "title": "7.4-7.10 祈愿台崔琰、谋董卓返场 夏日福利抢先来袭 临水照花*界甄姬夺宝上新",
+      "url": "https://www.sanguosha.com/news/20260701_8519_0210",
+      "publish_time": "2026-07-03 17:00:09",
+      "event_category": "weekly_main",
+      "event_start_date": "2026-07-04",
+      "event_end_date": "2026-07-10",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/07/20260701_8519_0210",
+      "main_image_count": 7,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:37:04+09:00"
+    },
+    {
+      "article_id": "20260630_2962_1315",
+      "title": "7.1-7.31阮瑀皮肤上新 进阶军典得3倍元宝返利！",
+      "url": "https://www.sanguosha.com/news/20260630_2962_1315",
+      "publish_time": "2026-06-30 15:16:20",
+      "event_category": "periodic_side",
+      "event_start_date": "2026-07-01",
+      "event_end_date": "2026-07-31",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/06/20260630_2962_1315",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:37:05+09:00"
+    },
+    {
+      "article_id": "20260630_5762_0815",
+      "title": "2026年7月排位赛将池调整公告",
+      "url": "https://www.sanguosha.com/news/20260630_5762_0815",
+      "publish_time": "2026-06-30 15:16:17",
+      "event_category": "periodic_side",
+      "event_start_date": "2026-07-01",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/06/20260630_5762_0815",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:37:07+09:00"
+    },
+    {
+      "article_id": "20260623_1116_0914",
+      "title": "6.27-7.3 祈愿台族荀莳、谋小乔返场 捻花沽酒*界曹植夺宝上新",
+      "url": "https://www.sanguosha.com/news/20260623_1116_0914",
+      "publish_time": "2026-06-26 17:00:23",
+      "event_category": "weekly_main",
+      "event_start_date": "2026-06-27",
+      "event_end_date": "2026-07-03",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/06/20260623_1116_0914",
+      "main_image_count": 6,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:37:12+09:00"
+    },
+    {
+      "article_id": "20260625_9014_5007",
+      "title": "6月25日《三国杀OL》停服维护延迟开服公告",
+      "url": "https://www.sanguosha.com/news/20260625_9014_5007",
+      "publish_time": "2026-06-25 07:52:06",
+      "event_category": "system_update",
+      "event_start_date": "2026-06-25",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/06/20260625_9014_5007",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:37:13+09:00"
+    },
+    {
+      "article_id": "20260624_8436_1410",
+      "title": "【重要】6月25日《三国杀OL》3.9.1版本更新停服维护公告",
+      "url": "https://www.sanguosha.com/news/20260624_8436_1410",
+      "publish_time": "2026-06-24 17:07:05",
+      "event_category": "system_update",
+      "event_start_date": "2026-06-25",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/06/20260624_8436_1410",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:37:14+09:00"
     }
   ],
   "timeline_check": {
@@ -795,13 +930,13 @@
     ]
   },
   "last_breakpoint": {
-    "oldest_archived_article_id": "20260715_9776_5613",
-    "oldest_event_start_date": "2026-07-20",
-    "next_candidate": "20260709_5388_3211 (7.11夏日盛典福利活动&限时玩法来袭！)"
+    "oldest_archived_article_id": "20260623_1116_0914",
+    "oldest_event_start_date": "2026-06-27",
+    "next_candidate": "20260615_9096_2719 (6.18-6.26 端午活动新品皮肤一览)"
   },
   "category_counts": {
-    "weekly_main": 23,
-    "system_update": 13,
-    "periodic_side": 16
+    "weekly_main": 26,
+    "system_update": 15,
+    "periodic_side": 20
   }
 }

@@ -1,0 +1,42 @@
+{
+  "article_id": "20260707_6715_4813",
+  "title": "7.11-7.19 夏日盛典裴秀、谋贾诩来袭 首充双倍重置 琳琅绘卷朔虎衔锋*曹纯上新",
+  "url": "https://www.sanguosha.com/news/20260707_6715_4813",
+  "publish_time": "2026-07-10 17:04:56",
+  "event_category": "weekly_main",
+  "event_start_date": "2026-07-11",
+  "event_end_date": "2026-07-19",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T18:36:55+09:00",
+  "main_image_count": 20,
+  "linked_page_count": 2,
+  "linked_image_total": 31,
+  "linked_pages": [
+    {
+      "id": "20260710_9479_0911",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "7.11-7.19 夏日盛典新品皮肤一览",
+      "url": "https://www.sanguosha.com/news/20260710_9479_0911",
+      "publish_time": "2026-07-10 17:04:48",
+      "local_dir": "linked/20260710_9479_0911",
+      "local_offline": "linked/20260710_9479_0911/offline.html",
+      "image_count": 27,
+      "notes": []
+    },
+    {
+      "id": "20260710_8109_0911",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "7.11-7.19 夏日盛典活动概率公示",
+      "url": "https://www.sanguosha.com/news/20260710_8109_0911",
+      "publish_time": "2026-07-10 17:04:52",
+      "local_dir": "linked/20260710_8109_0911",
+      "local_offline": "linked/20260710_8109_0911/offline.html",
+      "image_count": 4,
+      "notes": []
+    }
+  ],
+  "notes": []
+}
