@@ -9,15 +9,10 @@
   "event_end_date": "2023-10-27",
   "server_confidence": "confirmed_ol",
   "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
-  "archived_at": "2026-12-23T01:53:06+09:00",
-  "main_image_count": 18,
+  "archived_at": "2026-12-23T02:00:39+09:00",
+  "main_image_count": 22,
   "linked_page_count": 0,
   "linked_image_total": 0,
   "linked_pages": [],
-  "notes": [
-    "Image download failed: https://wwwoss.sanguosha.com/uploads/202310/k9uP1Rsdnr1twi2v.png?x-oss-process=image/quality,q_60 -> <urlopen error _ssl.c:1112: The handshake operation timed out>",
-    "Image download failed: https://wwwoss.sanguosha.com/uploads/202310/3TQoYnSLlfKo7DnH.png?x-oss-process=image/quality,q_60 -> <urlopen error _ssl.c:1112: The handshake operation timed out>",
-    "Image download failed: https://wwwoss.sanguosha.com/uploads/202310/fsyREnZ465XahgGX.png?x-oss-process=image/quality,q_60 -> <urlopen error _ssl.c:1112: The handshake operation timed out>",
-    "Image download failed: https://wwwoss.sanguosha.com/uploads/202310/TvFl3LpcPorpIIgl.png?x-oss-process=image/quality,q_60 -> <urlopen error _ssl.c:1112: The handshake operation timed out>"
-  ]
+  "notes": []
 }
