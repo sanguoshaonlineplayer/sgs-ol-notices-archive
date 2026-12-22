@@ -1,0 +1,4 @@
+.DS_Store
+_batch.json
+**/assets/*
+!**/assets/.gitkeep
