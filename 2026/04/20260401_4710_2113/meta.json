@@ -1,0 +1,42 @@
+{
+  "article_id": "20260401_4710_2113",
+  "title": "4.4-4.12 踏青祈福谋张让来袭 擎天柱石 碧野箜声*周妃&万军取首*谋关羽琳琅绘卷上新",
+  "url": "https://www.sanguosha.com/news/20260401_4710_2113",
+  "publish_time": "2026-04-03 17:06:25",
+  "event_category": "weekly_main",
+  "event_start_date": "2026-04-04",
+  "event_end_date": "2026-04-12",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T19:00:32+09:00",
+  "main_image_count": 20,
+  "linked_page_count": 2,
+  "linked_image_total": 29,
+  "linked_pages": [
+    {
+      "id": "20260403_2589_1714",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "4.4-4.12 踏青祈福活动新品皮肤一览",
+      "url": "https://www.sanguosha.com/news/20260403_2589_1714",
+      "publish_time": "2026-04-03 17:06:10",
+      "local_dir": "linked/20260403_2589_1714",
+      "local_offline": "linked/20260403_2589_1714/offline.html",
+      "image_count": 28,
+      "notes": []
+    },
+    {
+      "id": "20260403_3510_1614",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "4.4-4.12 踏青祈福活动概率公示",
+      "url": "https://www.sanguosha.com/news/20260403_3510_1614",
+      "publish_time": "2026-04-03 17:06:13",
+      "local_dir": "linked/20260403_3510_1614",
+      "local_offline": "linked/20260403_3510_1614/offline.html",
+      "image_count": 1,
+      "notes": []
+    }
+  ],
+  "notes": []
+}

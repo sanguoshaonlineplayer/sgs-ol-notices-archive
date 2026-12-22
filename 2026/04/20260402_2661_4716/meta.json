@@ -1,0 +1,30 @@
+{
+  "article_id": "20260402_2661_4716",
+  "title": "4.4-4.10全民斗地主S11开赛 赢华为Mate80手机大奖！",
+  "url": "https://www.sanguosha.com/news/20260402_2661_4716",
+  "publish_time": "2026-04-03 13:31:18",
+  "event_category": "periodic_side",
+  "event_start_date": "2026-04-04",
+  "event_end_date": "2026-04-10",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T19:00:39+09:00",
+  "main_image_count": 1,
+  "linked_page_count": 1,
+  "linked_image_total": 8,
+  "linked_pages": [
+    {
+      "id": "20240903_5769_0515",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "智竞称号，榜上有名！三国杀技术等级评定开启！",
+      "url": "https://www.sanguosha.com/news/20240903_5769_0515",
+      "publish_time": "2024-09-03 15:07:16",
+      "local_dir": "linked/20240903_5769_0515",
+      "local_offline": "linked/20240903_5769_0515/offline.html",
+      "image_count": 8,
+      "notes": []
+    }
+  ],
+  "notes": []
+}
