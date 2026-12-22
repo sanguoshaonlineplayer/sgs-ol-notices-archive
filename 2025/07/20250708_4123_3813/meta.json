@@ -1,0 +1,52 @@
+{
+  "article_id": "20250708_4123_3813",
+  "title": "7.12-7.20 夏日许愿魔貂蝉、管亥来袭 限时双倍重置 盛典祈愿魔吕布上新",
+  "url": "https://www.sanguosha.com/news/20250708_4123_3813",
+  "publish_time": "2025-07-11 17:06:17",
+  "event_category": "weekly_main",
+  "event_start_date": "2025-07-12",
+  "event_end_date": "2025-07-20",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T22:25:55+09:00",
+  "main_image_count": 34,
+  "linked_page_count": 2,
+  "linked_image_total": 28,
+  "linked_pages": [
+    {
+      "id": "20250711_1128_3414",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "7.12-7.20 夏日盛典新品皮肤一览",
+      "url": "https://www.sanguosha.com/news/20250711_1128_3414",
+      "publish_time": "2025-07-11 17:06:12",
+      "local_dir": "linked/20250711_1128_3414",
+      "local_offline": "linked/20250711_1128_3414/offline.html",
+      "image_count": 26,
+      "notes": [
+        "Image download failed: https://wwwoss.sanguosha.com/uploads/202507/kbzIPQ49ort1GbDe.gif -> <urlopen error _ssl.c:1112: The handshake operation timed out>",
+        "Image download failed: https://wwwoss.sanguosha.com/uploads/202507/JdPvo0qhQjD9MzgP.gif -> <urlopen error _ssl.c:1112: The handshake operation timed out>",
+        "Image download failed: https://wwwoss.sanguosha.com/uploads/202507/yCpM6HCRmW27PNIn.gif -> <urlopen error _ssl.c:1112: The handshake operation timed out>",
+        "Image download failed: https://wwwoss.sanguosha.com/uploads/202507/KBA3gwO4Acsau7ml.gif -> <urlopen error _ssl.c:1112: The handshake operation timed out>"
+      ]
+    },
+    {
+      "id": "20250711_5238_3314",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "7.12-7.20 夏日盛典概率公示",
+      "url": "https://www.sanguosha.com/news/20250711_5238_3314",
+      "publish_time": "2025-07-11 17:06:14",
+      "local_dir": "linked/20250711_5238_3314",
+      "local_offline": "linked/20250711_5238_3314/offline.html",
+      "image_count": 2,
+      "notes": []
+    }
+  ],
+  "notes": [
+    "[20250711_1128_3414] Image download failed: https://wwwoss.sanguosha.com/uploads/202507/kbzIPQ49ort1GbDe.gif -> <urlopen error _ssl.c:1112: The handshake operation timed out>",
+    "[20250711_1128_3414] Image download failed: https://wwwoss.sanguosha.com/uploads/202507/JdPvo0qhQjD9MzgP.gif -> <urlopen error _ssl.c:1112: The handshake operation timed out>",
+    "[20250711_1128_3414] Image download failed: https://wwwoss.sanguosha.com/uploads/202507/yCpM6HCRmW27PNIn.gif -> <urlopen error _ssl.c:1112: The handshake operation timed out>",
+    "[20250711_1128_3414] Image download failed: https://wwwoss.sanguosha.com/uploads/202507/KBA3gwO4Acsau7ml.gif -> <urlopen error _ssl.c:1112: The handshake operation timed out>"
+  ]
+}
