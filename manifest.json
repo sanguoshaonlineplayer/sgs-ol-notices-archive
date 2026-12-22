@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T21:40:35+09:00",
+  "updated_at": "2026-12-22T21:49:22+09:00",
   "source_list_url": "https://www.sanguosha.com/news/activity",
-  "total_archived_events": 134,
+  "total_archived_events": 142,
   "events": [
     {
       "article_id": "20261215_4766_2314",
@@ -2000,6 +2000,126 @@
       "linked_page_count": 0,
       "linked_image_total": 0,
       "archived_at": "2026-12-22T21:40:35+09:00"
+    },
+    {
+      "article_id": "20251118_7696_4813",
+      "title": "11.22-11.29 小雪祈福谋戏志才来袭 飞鸿惊雪*族钟琰琳琅绘卷上新",
+      "url": "https://www.sanguosha.com/news/20251118_7696_4813",
+      "publish_time": "2025-11-21 17:02:03",
+      "event_category": "weekly_main",
+      "event_start_date": "2025-11-22",
+      "event_end_date": "2025-11-29",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/11/20251118_7696_4813",
+      "main_image_count": 18,
+      "linked_page_count": 2,
+      "linked_image_total": 19,
+      "archived_at": "2026-12-22T21:46:15+09:00"
+    },
+    {
+      "article_id": "20251119_4031_5014",
+      "title": "【重要】11月20日《三国杀OL》3.8.5版本更新停服维护公告",
+      "url": "https://www.sanguosha.com/news/20251119_4031_5014",
+      "publish_time": "2025-11-19 16:59:43",
+      "event_category": "system_update",
+      "event_start_date": "2025-11-20",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/11/20251119_4031_5014",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T21:46:17+09:00"
+    },
+    {
+      "article_id": "20251119_2694_0816",
+      "title": "11.20-11.26国战限时玩法 合纵连横上线！",
+      "url": "https://www.sanguosha.com/news/20251119_2694_0816",
+      "publish_time": "2025-11-19 16:59:39",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-11-20",
+      "event_end_date": "2025-11-26",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/11/20251119_2694_0816",
+      "main_image_count": 1,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T21:46:23+09:00"
+    },
+    {
+      "article_id": "20251111_7617_5214",
+      "title": "11.17-11.21 占星秘宝王瓘、张燕返场 璇玉瑶金*张让夺宝上新",
+      "url": "https://www.sanguosha.com/news/20251111_7617_5214",
+      "publish_time": "2025-11-14 17:00:09",
+      "event_category": "weekly_main",
+      "event_start_date": "2025-11-17",
+      "event_end_date": "2025-11-21",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/11/20251111_7617_5214",
+      "main_image_count": 11,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T21:46:36+09:00"
+    },
+    {
+      "article_id": "20251108_9576_5410",
+      "title": "11.10-11.16国战限时玩法 新武将吴懿、钟会加入将池",
+      "url": "https://www.sanguosha.com/news/20251108_9576_5410",
+      "publish_time": "2025-11-08 11:05:07",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-11-10",
+      "event_end_date": "2025-11-16",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/11/20251108_9576_5410",
+      "main_image_count": 2,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T21:46:41+09:00"
+    },
+    {
+      "article_id": "20251107_7674_4517",
+      "title": "11.8-11.14全民斗地主S7海选赛开赛 赢华为Mate70手机大奖！",
+      "url": "https://www.sanguosha.com/news/20251107_7674_4517",
+      "publish_time": "2025-11-07 17:49:09",
+      "event_category": "periodic_side",
+      "event_start_date": "2025-11-08",
+      "event_end_date": "2025-11-14",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/11/20251107_7674_4517",
+      "main_image_count": 1,
+      "linked_page_count": 1,
+      "linked_image_total": 8,
+      "archived_at": "2026-12-22T21:47:21+09:00"
+    },
+    {
+      "article_id": "20251104_5570_1514",
+      "title": "11.8-11.16 特惠祈福族王广、界沮授来袭 王朗积分活动 镂舆绘策*费祎琳琅绘卷上新",
+      "url": "https://www.sanguosha.com/news/20251104_5570_1514",
+      "publish_time": "2025-11-07 17:16:04",
+      "event_category": "weekly_main",
+      "event_start_date": "2025-11-08",
+      "event_end_date": "2025-11-16",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/11/20251104_5570_1514",
+      "main_image_count": 22,
+      "linked_page_count": 2,
+      "linked_image_total": 27,
+      "archived_at": "2026-12-22T21:48:54+09:00"
+    },
+    {
+      "article_id": "20251105_5417_5713",
+      "title": "【重要】11月6日《三国杀OL》临时停服维护公告",
+      "url": "https://www.sanguosha.com/news/20251105_5417_5713",
+      "publish_time": "2025-11-05 17:04:39",
+      "event_category": "system_update",
+      "event_start_date": "2025-11-06",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2025/11/20251105_5417_5713",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T21:49:22+09:00"
     }
   ],
   "timeline_check": {
@@ -2025,13 +2145,13 @@
     ]
   },
   "last_breakpoint": {
-    "oldest_archived_article_id": "20251125_7084_4714",
-    "oldest_event_start_date": "2025-11-30",
-    "next_candidate": "page=21"
+    "oldest_archived_article_id": "20251104_5570_1514",
+    "oldest_event_start_date": "2025-11-08",
+    "next_candidate": "page=22"
   },
   "category_counts": {
-    "weekly_main": 56,
-    "system_update": 25,
-    "periodic_side": 53
+    "weekly_main": 59,
+    "system_update": 27,
+    "periodic_side": 56
   }
 }

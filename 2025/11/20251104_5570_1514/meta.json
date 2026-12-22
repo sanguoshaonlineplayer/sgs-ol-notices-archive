@@ -1,0 +1,42 @@
+{
+  "article_id": "20251104_5570_1514",
+  "title": "11.8-11.16 特惠祈福族王广、界沮授来袭 王朗积分活动 镂舆绘策*费祎琳琅绘卷上新",
+  "url": "https://www.sanguosha.com/news/20251104_5570_1514",
+  "publish_time": "2025-11-07 17:16:04",
+  "event_category": "weekly_main",
+  "event_start_date": "2025-11-08",
+  "event_end_date": "2025-11-16",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T21:48:54+09:00",
+  "main_image_count": 22,
+  "linked_page_count": 2,
+  "linked_image_total": 27,
+  "linked_pages": [
+    {
+      "id": "20251107_2692_4313",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "11.8-11.16 特惠祈福新品皮肤一览",
+      "url": "https://www.sanguosha.com/news/20251107_2692_4313",
+      "publish_time": "2025-11-07 17:15:00",
+      "local_dir": "linked/20251107_2692_4313",
+      "local_offline": "linked/20251107_2692_4313/offline.html",
+      "image_count": 26,
+      "notes": []
+    },
+    {
+      "id": "20251107_7029_4313",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "11.8-11.16 特惠祈福概率公示",
+      "url": "https://www.sanguosha.com/news/20251107_7029_4313",
+      "publish_time": "2025-11-07 17:15:05",
+      "local_dir": "linked/20251107_7029_4313",
+      "local_offline": "linked/20251107_7029_4313/offline.html",
+      "image_count": 1,
+      "notes": []
+    }
+  ],
+  "notes": []
+}
