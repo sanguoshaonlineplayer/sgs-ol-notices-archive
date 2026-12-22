@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T18:48:08+09:00",
+  "updated_at": "2026-12-22T18:52:13+09:00",
   "source_list_url": "https://www.sanguosha.com/news/activity",
-  "total_archived_events": 69,
+  "total_archived_events": 78,
   "events": [
     {
       "article_id": "20261215_4766_2314",
@@ -1025,6 +1025,141 @@
       "linked_page_count": 0,
       "linked_image_total": 0,
       "archived_at": "2026-12-22T18:48:08+09:00"
+    },
+    {
+      "article_id": "20260519_3776_3013",
+      "title": "5.23-5.30 初夏祈愿崔琰来袭 遐思黛远*族钟琰&犗饵钓兕*谋文丑琳琅绘卷上新",
+      "url": "https://www.sanguosha.com/news/20260519_3776_3013",
+      "publish_time": "2026-05-22 17:01:53",
+      "event_category": "weekly_main",
+      "event_start_date": "2026-05-23",
+      "event_end_date": "2026-05-30",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/05/20260519_3776_3013",
+      "main_image_count": 22,
+      "linked_page_count": 1,
+      "linked_image_total": 1,
+      "archived_at": "2026-12-22T18:49:29+09:00"
+    },
+    {
+      "article_id": "20260518_2399_3313",
+      "title": "【重要】5月21日《三国杀OL》3.9.0版本更新停服维护公告",
+      "url": "https://www.sanguosha.com/news/20260518_2399_3313",
+      "publish_time": "2026-05-20 17:37:00",
+      "event_category": "system_update",
+      "event_start_date": "2026-05-21",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/05/20260518_2399_3313",
+      "main_image_count": 1,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:49:32+09:00"
+    },
+    {
+      "article_id": "20260513_8851_2613",
+      "title": "5.16-5.22 奇珍翻翻乐神张角、族吴苋返场 势若焚风*李傕夺宝上新",
+      "url": "https://www.sanguosha.com/news/20260513_8851_2613",
+      "publish_time": "2026-05-15 17:00:23",
+      "event_category": "weekly_main",
+      "event_start_date": "2026-05-16",
+      "event_end_date": "2026-05-22",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/05/20260513_8851_2613",
+      "main_image_count": 11,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:49:38+09:00"
+    },
+    {
+      "article_id": "20260506_3439_0017",
+      "title": "5.11-5.15 祈愿台族荀莳、谋董卓返场 祥莺瑞秀*胡金定夺宝上新",
+      "url": "https://www.sanguosha.com/news/20260506_3439_0017",
+      "publish_time": "2026-05-09 17:04:50",
+      "event_category": "weekly_main",
+      "event_start_date": "2026-05-11",
+      "event_end_date": "2026-05-15",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/05/20260506_3439_0017",
+      "main_image_count": 6,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:50:10+09:00"
+    },
+    {
+      "article_id": "20260427_9510_4213",
+      "title": "5.1-5.10 开黑祈福魔孙权来袭 限时双倍重置 开黑魔珠魔张飞上新",
+      "url": "https://www.sanguosha.com/news/20260427_9510_4213",
+      "publish_time": "2026-04-30 17:01:04",
+      "event_category": "weekly_main",
+      "event_start_date": "2026-05-01",
+      "event_end_date": "2026-05-10",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/04/20260427_9510_4213",
+      "main_image_count": 27,
+      "linked_page_count": 2,
+      "linked_image_total": 32,
+      "archived_at": "2026-12-22T18:51:34+09:00"
+    },
+    {
+      "article_id": "20260428_5265_5717",
+      "title": "5.1开黑季福利活动&限时玩法来袭！",
+      "url": "https://www.sanguosha.com/news/20260428_5265_5717",
+      "publish_time": "2026-04-30 17:01:01",
+      "event_category": "periodic_side",
+      "event_start_date": "2026-05-01",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/04/20260428_5265_5717",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:51:36+09:00"
+    },
+    {
+      "article_id": "20260424_3740_1214",
+      "title": "5.1-5.31族钟繇皮肤上新 开黑季军典奖励加码！",
+      "url": "https://www.sanguosha.com/news/20260424_3740_1214",
+      "publish_time": "2026-04-30 09:52:33",
+      "event_category": "periodic_side",
+      "event_start_date": "2026-05-01",
+      "event_end_date": "2026-05-31",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/04/20260424_3740_1214",
+      "main_image_count": 1,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:51:41+09:00"
+    },
+    {
+      "article_id": "20260428_6435_4317",
+      "title": "2026年5月排位赛将池调整公告",
+      "url": "https://www.sanguosha.com/news/20260428_6435_4317",
+      "publish_time": "2026-04-30 09:52:22",
+      "event_category": "periodic_side",
+      "event_start_date": "2026-05-01",
+      "event_end_date": null,
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/04/20260428_6435_4317",
+      "main_image_count": 0,
+      "linked_page_count": 0,
+      "linked_image_total": 0,
+      "archived_at": "2026-12-22T18:51:42+09:00"
+    },
+    {
+      "article_id": "20260429_9976_0415",
+      "title": "5.1-5.7全民斗地主S12开赛 赢华为Mate80手机大奖！",
+      "url": "https://www.sanguosha.com/news/20260429_9976_0415",
+      "publish_time": "2026-04-30 09:52:17",
+      "event_category": "periodic_side",
+      "event_start_date": "2026-05-01",
+      "event_end_date": "2026-05-07",
+      "server_confidence": "confirmed_ol",
+      "local_dir": "archive/2026/04/20260429_9976_0415",
+      "main_image_count": 1,
+      "linked_page_count": 1,
+      "linked_image_total": 8,
+      "archived_at": "2026-12-22T18:52:13+09:00"
     }
   ],
   "timeline_check": {
@@ -1050,13 +1185,13 @@
     ]
   },
   "last_breakpoint": {
-    "oldest_archived_article_id": "20260527_6295_3313",
-    "oldest_event_start_date": "2026-05-31",
-    "next_candidate": "20260519_3776_3013 (5.23-5.30 初夏祈愿崔琰来袭 遐思黛远*族钟琰&犗饵钓兕*谋文丑琳琅绘卷上新)"
+    "oldest_archived_article_id": "20260427_9510_4213",
+    "oldest_event_start_date": "2026-05-01",
+    "next_candidate": "20260422_7230_4413 (4.26-4.30 祈愿台谋董昭、谋袁绍返场 宴蛇取祸*吕伯奢夺宝上新)"
   },
   "category_counts": {
-    "weekly_main": 30,
-    "system_update": 16,
-    "periodic_side": 23
+    "weekly_main": 34,
+    "system_update": 17,
+    "periodic_side": 27
   }
 }

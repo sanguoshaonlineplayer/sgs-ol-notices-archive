@@ -1,0 +1,42 @@
+{
+  "article_id": "20260427_9510_4213",
+  "title": "5.1-5.10 开黑祈福魔孙权来袭 限时双倍重置 开黑魔珠魔张飞上新",
+  "url": "https://www.sanguosha.com/news/20260427_9510_4213",
+  "publish_time": "2026-04-30 17:01:04",
+  "event_category": "weekly_main",
+  "event_start_date": "2026-05-01",
+  "event_end_date": "2026-05-10",
+  "server_confidence": "confirmed_ol",
+  "confidence_reason": "页面 <title> 含 '三国杀OL官网'",
+  "archived_at": "2026-12-22T18:51:34+09:00",
+  "main_image_count": 27,
+  "linked_page_count": 2,
+  "linked_image_total": 32,
+  "linked_pages": [
+    {
+      "id": "20260429_6086_4716",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "5.1-5.10 开黑季活动新品皮肤一览",
+      "url": "https://www.sanguosha.com/news/20260429_6086_4716",
+      "publish_time": "2026-04-30 17:00:58",
+      "local_dir": "linked/20260429_6086_4716",
+      "local_offline": "linked/20260429_6086_4716/offline.html",
+      "image_count": 30,
+      "notes": []
+    },
+    {
+      "id": "20260429_1115_4716",
+      "kind": "news",
+      "relation": "linked_in_body",
+      "title": "5.1-5.10 开黑季活动概率公示",
+      "url": "https://www.sanguosha.com/news/20260429_1115_4716",
+      "publish_time": "2026-04-30 17:00:56",
+      "local_dir": "linked/20260429_1115_4716",
+      "local_offline": "linked/20260429_1115_4716/offline.html",
+      "image_count": 2,
+      "notes": []
+    }
+  ],
+  "notes": []
+}
