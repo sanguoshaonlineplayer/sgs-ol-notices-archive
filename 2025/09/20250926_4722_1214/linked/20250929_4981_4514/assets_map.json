@@ -1,0 +1,20 @@
+[
+  {
+    "original_url": "https://wwwoss.sanguosha.com/uploads/202509/muQ7LPIaHxktRY6D.png?x-oss-process=image/quality,q_80",
+    "local_path": "assets/img_01.png",
+    "alt": "",
+    "size_bytes": 656533
+  },
+  {
+    "original_url": "https://wwwoss.sanguosha.com/uploads/202509/1YJgSiV4lPtQ4Hxc.png?x-oss-process=image/quality,q_80",
+    "local_path": "assets/img_02.png",
+    "alt": "",
+    "size_bytes": 55883
+  },
+  {
+    "original_url": "https://wwwoss.sanguosha.com/uploads/202509/rHPdIcIXIfAzSguk.png?x-oss-process=image/quality,q_80",
+    "local_path": "assets/img_03.png",
+    "alt": "",
+    "size_bytes": 55883
+  }
+]
