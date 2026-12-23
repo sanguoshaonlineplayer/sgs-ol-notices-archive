@@ -15373,8 +15373,8 @@
       "url": "https://www.sanguosha.com/news/20200219_7779_4723",
       "publish_time": "2020-02-20 21:06:57",
       "event_category": "weekly_main",
-      "event_start_date": "2020-02-20",
-      "event_end_date": null,
+      "event_start_date": "2020-02-21",
+      "event_end_date": "2020-02-27",
       "server_confidence": "confirmed_ol",
       "local_dir": "2020/02/20200219_7779_4723",
       "main_image_count": 11,
@@ -15414,15 +15414,7 @@
     }
   ],
   "timeline_check": {
-    "gaps": [
-      {
-        "after": "20200212_2391_1223",
-        "before": "20200226_7500_2311",
-        "missing_start": "2020-02-21",
-        "missing_end": "2020-02-27",
-        "missing_days": 7
-      }
-    ],
+    "gaps": [],
     "event_overlaps": [
       {
         "first": "20200928_6110_1322",
