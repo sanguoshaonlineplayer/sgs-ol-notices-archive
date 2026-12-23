@@ -12269,7 +12269,7 @@
       "publish_time": "2021-05-20 20:50:03",
       "event_category": "weekly_main",
       "event_start_date": "2021-05-21",
-      "event_end_date": null,
+      "event_end_date": "2021-05-27",
       "server_confidence": "confirmed_ol",
       "local_dir": "2021/05/20210520_5795_0515",
       "main_image_count": 12,
@@ -12354,15 +12354,7 @@
     }
   ],
   "timeline_check": {
-    "gaps": [
-      {
-        "after": "20210513_1548_3811",
-        "before": "20210526_6658_2915",
-        "missing_start": "2021-05-21",
-        "missing_end": "2021-05-27",
-        "missing_days": 7
-      }
-    ],
+    "gaps": [],
     "event_overlaps": [],
     "overlapping_page1_announcements": [
       {
