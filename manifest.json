@@ -15148,8 +15148,8 @@
       "url": "https://www.sanguosha.com/news/20200402_2883_1111",
       "publish_time": "2020-04-02 23:15:30",
       "event_category": "weekly_main",
-      "event_start_date": "2020-04-02",
-      "event_end_date": null,
+      "event_start_date": "2020-04-03",
+      "event_end_date": "2020-04-09",
       "server_confidence": "confirmed_ol",
       "local_dir": "2020/04/20200402_2883_1111",
       "main_image_count": 11,
@@ -15208,8 +15208,8 @@
       "url": "https://www.sanguosha.com/news/20200319_7559_5709",
       "publish_time": "2020-03-19 19:40:33",
       "event_category": "weekly_main",
-      "event_start_date": "2020-03-19",
-      "event_end_date": null,
+      "event_start_date": "2020-03-20",
+      "event_end_date": "2020-03-26",
       "server_confidence": "confirmed_ol",
       "local_dir": "2020/03/20200319_7559_5709",
       "main_image_count": 14,
@@ -15268,8 +15268,8 @@
       "url": "https://www.sanguosha.com/news/20200309_9341_0417",
       "publish_time": "2020-03-12 19:41:18",
       "event_category": "weekly_main",
-      "event_start_date": "2020-03-12",
-      "event_end_date": null,
+      "event_start_date": "2020-03-13",
+      "event_end_date": "2020-03-19",
       "server_confidence": "confirmed_ol",
       "local_dir": "2020/03/20200309_9341_0417",
       "main_image_count": 8,
@@ -15294,15 +15294,7 @@
     }
   ],
   "timeline_check": {
-    "gaps": [
-      {
-        "after": "20200325_5115_3921",
-        "before": "20200408_9743_1722",
-        "missing_start": "2020-04-03",
-        "missing_end": "2020-04-09",
-        "missing_days": 7
-      }
-    ],
+    "gaps": [],
     "event_overlaps": [
       {
         "first": "20200928_6110_1322",
