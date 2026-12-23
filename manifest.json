@@ -14309,7 +14309,7 @@
       "publish_time": "2020-08-20 21:05:01",
       "event_category": "weekly_main",
       "event_start_date": "2020-08-21",
-      "event_end_date": null,
+      "event_end_date": "2020-08-27",
       "server_confidence": "confirmed_ol",
       "local_dir": "2020/08/20200820_9176_5215",
       "main_image_count": 15,
@@ -14349,15 +14349,7 @@
     }
   ],
   "timeline_check": {
-    "gaps": [
-      {
-        "after": "20200811_5552_1522",
-        "before": "20200826_3867_1319",
-        "missing_start": "2020-08-21",
-        "missing_end": "2020-08-27",
-        "missing_days": 7
-      }
-    ],
+    "gaps": [],
     "event_overlaps": [
       {
         "first": "20200928_6110_1322",
